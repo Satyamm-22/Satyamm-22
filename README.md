@@ -90,7 +90,7 @@ Course project (IDC409): a speech-to-text (ASR) pipeline on English audio from *
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-satyamraj22jan%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ms24047@iisermohali.ac.in)
+[![Email](https://img.shields.io/badge/Email-ms24047@iisermohali.ac.in-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ms24047@iisermohali.ac.in)
 [![GitHub](https://img.shields.io/badge/GitHub-Satyamm--22-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Satyamm-22)
 <!-- Add your LinkedIn here:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-your--name-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-id)
