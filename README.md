@@ -18,10 +18,9 @@
 
 I'm a **third-year BS-MS (Biology) student at IISER Mohali**, Punjab, working toward a career as a **bio data scientist**. I like combining programming and data-driven methods with biological questions, and I learn by building small, real projects.
 
-- 🔭 Currently learning **data science** and strengthening my **Python**
+- 🔭 Currently learning **data science** and strengthening my **Python** and Machine learning
 - 🧪 Hands-on background in cell biology, molecular biology and developmental biology
 - 🎓 **Reliance Foundation Undergraduate Scholar**
-- 🗣️ Languages: English, Hindi, Maithili
 
 ---
 
@@ -32,6 +31,7 @@ Bioinformatics and computational biology, with a growing interest in using progr
 - Disease biology and viral infections
 - The effects of drugs, medicines, toxins and venoms on biological systems
 - Applying computational methods to analyse and interpret such biological data
+- Data science and Machine learning
 
 ---
 
@@ -76,8 +76,6 @@ Course project (IDC409): a speech-to-text (ASR) pipeline on English audio from *
 | Developmental biology | Chick embryo, zebrafish, *Drosophila*, *C. elegans* |
 | Molecular biology | DNA extraction, PCR, gel electrophoresis, gene cloning, bacterial transformation, plant genotyping, BiFC and GUS assays |
 
-**Other:** Video editing
-
 ---
 
 ## 🎓 Education
@@ -92,7 +90,7 @@ Course project (IDC409): a speech-to-text (ASR) pipeline on English audio from *
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-satyamraj22jan%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:satyamraj22jan@gmail.com)
+[![Email](https://img.shields.io/badge/Email-satyamraj22jan%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ms24047@iisermohali.ac.in)
 [![GitHub](https://img.shields.io/badge/GitHub-Satyamm--22-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Satyamm-22)
 <!-- Add your LinkedIn here:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-your--name-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-id)
